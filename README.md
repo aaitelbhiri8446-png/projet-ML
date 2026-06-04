@@ -17,7 +17,7 @@ projet-ML/
 │
 ├── ml_projet_complet.py        # Script principal
 ├── README.md                   # Ce fichier
-├── rapport_machine_learning.docx  # Rapport écrit
+
 │
 └── outputs/                    # Figures générées automatiquement
     ├── fig1_comparaison_performances.png
