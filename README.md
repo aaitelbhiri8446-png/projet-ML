@@ -17,7 +17,6 @@ projet-ML/
 │
 ├── ml_projet_complet.py        # Script principal
 ├── README.md                   # Ce fichier
-
 │
 └── outputs/                    # Figures générées automatiquement
     ├── fig1_comparaison_performances.png
